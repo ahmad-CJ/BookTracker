@@ -1,2 +1,2 @@
-# django-capstone-project-booktracker
+# django-capstone-project-BookTracker
 By ahmad Hamed Fadi Alnsheiwat
