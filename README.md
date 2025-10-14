@@ -74,9 +74,44 @@ BookTracker is a comprehensive web application for book lovers to organize and m
    - Read vs unread books
    - Reading progress tracking
 
-### User Story
+### User Journy
 1. **New User**: Register → Login → Add first book → Track reading
 2. **Returning User**: Login → View library → Update progress → Add reviews
+
+### User Story
+User Story 1: Authintication
+1. As a user, I want to log out to keep my account secure.
+2. As a user, I want to create a new account so that I can access the platform.
+3. As a user, I want to log in to my account so that I can manage my books and reviews.
+
+User Story 2: Add and manage books
+
+As a registered user,
+I want to add, edit, and delete books in my collection,
+ so that I can keep track of the books I own or want to read.
+
+User Story 3: Track reading progress
+
+As a user,
+ I want to mark books as “read” or “unread”,
+ so that I can easily monitor my reading progress.
+
+User Story 4: Review books
+
+As a user,
+ I want to leave a rating and review for books I’ve read,
+ so that I can share my opinions and remember what I thought about each book.
+
+User Story 5: Personalized experience
+
+As a user,
+ I want to have my own private list of books linked to my account,
+ so that my data is secure and not shared with other users.
+
+User Story 6: Book Detailes
+
+ As a user, I want to view book details (title, author, description, category, rating) so that I can learn more about each book.
+
 
 ## Technical Implementation
 
@@ -276,6 +311,7 @@ def signup(request):
 ---
 ##Project ScreenShots
 
+
 ![Add](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/32529c92-5ff0-4721-8cce-022abee6f571)
 ![about2](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/297ffecd-64a6-4ecb-bd20-e802e7879137)
 ![about1](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/75cfad3e-b780-46db-bff2-bb909f25504d)
@@ -292,4 +328,4 @@ def signup(request):
 ![Delete](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/afb1b4aa-4e55-4647-b0ac-7649fe414a5d)
 ![All books](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/eca23f03-7024-4d44-b669-f383fc70aa83)
 ![Admin](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/c381e9a4-580d-4740-8617-611746d9b0ab)
-
+![mobile](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/b366274d-0783-401d-ac54-a1fda8833b5d)
