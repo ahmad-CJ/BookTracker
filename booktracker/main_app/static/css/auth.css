@@ -1,0 +1,110 @@
+/* Container for the authentication section, centered on the page */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 2rem 0;
+}
+
+/* Card-style container for the authentication form */
+.auth-card {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+}
+/* Header of the authentication form */
+.auth-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+/* Styling for the header title */
+.auth-header h2 {
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+}
+/* Styling for the subtitle or description in the header */
+.auth-header p {
+    color: #666;
+    margin: 0;
+}
+/* General form styling */
+.auth-form {
+    margin-bottom: 1.5rem;
+}
+/* Grouping form fields for proper spacing */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+/* Styling for the label of each form field */
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+/* Styling for text fields (input) and select elements */
+.form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+/* Focused state for form fields */
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+/* Button styling for authentication (e.g., Login/Sign Up buttons) */
+.btn-auth {
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+}
+/* Styling for error messages */
+.error-message {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 0.75rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--danger-color);
+}
+/* Styling for individual field errors under form fields */
+.field-error {
+    color: var(--danger-color);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+/* Footer section for the authentication form */
+.auth-footer {
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+/* Styling for links in the footer */
+.auth-footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+/* Hover effect for the footer links */
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+/* Media query for smaller screens (mobile devices) */
+@media (max-width: 768px) {
+    .auth-container {
+        padding: 1rem;
+    }
+    
+    .auth-card {
+        padding: 2rem;
+    }
+}
