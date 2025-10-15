@@ -369,6 +369,6 @@ def signup(request):
 - **SMACSS**: http://smacss.com/
 - **CSS Architecture**: https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Organizing
 
---
+---
 
 ## Project By Ahmad Hamed and Fadi Alnshiewat
