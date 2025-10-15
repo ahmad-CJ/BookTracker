@@ -120,6 +120,17 @@ User Story 6: Book Detailes
 #### Book Model
 ```python
 class Book(models.Model):
+    GENRE_CHOICES = [
+        ('Novel', 'Novel'),
+        ('Science Fiction', 'Science Fiction'),
+        ('History', 'History'),
+        ('Self Development', 'Self Development'),
+        ('Biography', 'Biography'),
+        ('Literature', 'Literature'),
+        ('Poetry', 'Poetry'),
+        ('Children', 'Children'),
+        ('Other', 'Other'),
+    ]
     title = models.CharField(max_length=200)
     author = models.CharField(max_length=100)
     genre = models.CharField(choices=GENRE_CHOICES)
