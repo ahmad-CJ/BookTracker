@@ -317,7 +317,8 @@ def signup(request):
 
 ---
 ## ER Drawing
-![image (1)](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/86016eaa-9cd7-4c77-b936-7a32353560a9)
+
+![1000442999](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/d47c7e26-0022-4d61-8e2e-63ba76d870ab)
 
 ---
 ## Project ScreenShots
