@@ -309,7 +309,7 @@ def signup(request):
 ![image (1)](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/86016eaa-9cd7-4c77-b936-7a32353560a9)
 
 ---
-##Project ScreenShots
+## Project ScreenShots
 
 
 ![Add](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/32529c92-5ff0-4721-8cce-022abee6f571)
@@ -329,3 +329,46 @@ def signup(request):
 ![All books](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/eca23f03-7024-4d44-b669-f383fc70aa83)
 ![Admin](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/c381e9a4-580d-4740-8617-611746d9b0ab)
 ![mobile](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/b366274d-0783-401d-ac54-a1fda8833b5d)
+![Add book phone](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/3f136c33-b6f6-418b-9348-989ec979b04f)
+
+## Our Resources
+##  **CSS Grid & Layout**
+- **MDN CSS Grid**: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout
+- **W3C Grid Specification**: https://www.w3.org/TR/css-grid-1/
+- **CSS Flexbox**: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout
+
+
+##  **Responsive Design**
+- **CSS Media Queries**: https://www.w3.org/TR/css3-mediaqueries/
+- **MDN Responsive Design**: https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
+- **Viewport Units**: https://developer.mozilla.org/en-US/docs/Web/CSS/length
+
+##  **CSS Transitions & Animations**
+- **CSS Transitions**: https://www.w3.org/TR/css-transitions-1/
+- **CSS Transforms**: https://developer.mozilla.org/en-US/docs/Web/CSS/transform
+- **CSS Animations**: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations
+
+##  **Card Design & Shadows**
+- **CSS Box Shadow**: https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
+- **Border Radius**: https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius
+- **Material Design Cards**: https://m3.material.io/components/cards
+
+##  **Form Styling**
+- **CSS Form Styling**: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+- **Modern Form Design**: https://moderncss.dev/custom-css-styles-for-form-inputs-and-textareas/
+
+##  **General Resources**
+- **MDN CSS Reference**: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+- **W3C CSS Specifications**: https://www.w3.org/Style/CSS/
+- **CSS-Tricks**: https://css-tricks.com/
+- **Can I Use**: https://caniuse.com/
+- **W3Schools**: https://W3Schools.com
+
+##  **CSS Methodology**
+- **BEM Methodology**: http://getbem.com/
+- **SMACSS**: http://smacss.com/
+- **CSS Architecture**: https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Organizing
+
+--
+
+## Project By Ahmad Hamed and Fadi Alnshiewat
