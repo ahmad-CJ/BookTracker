@@ -383,4 +383,4 @@ def signup(request):
 
 ---
 
-## Project By Ahmad Hamed and Fadi Alnshiewat
+## Project By Ahmad Hamed
