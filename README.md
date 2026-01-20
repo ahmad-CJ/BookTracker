@@ -325,7 +325,6 @@ def signup(request):
 
 
 ![Add](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/32529c92-5ff0-4721-8cce-022abee6f571)
-![about2](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/297ffecd-64a6-4ecb-bd20-e802e7879137)
 ![about1](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/75cfad3e-b780-46db-bff2-bb909f25504d)
 ![about](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/1bd805eb-c4a7-478d-b54a-6fb44d3f3427)
 ![signin](https://git.generalassemb.ly/ahmadhamed/django-capstone-project-booktracker/assets/55746/50a98f78-8e27-4ec2-9e8e-5eec87773c17)
